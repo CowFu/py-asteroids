@@ -37,6 +37,12 @@ def main():
             if asteroid.collide(player):
                 print("Game Over!")
                 return
+        for shot in shots:
+            for asteroid in asteroids:
+                if shot.collide(asteroid):
+                    asteroid.kill()
+                    shot.kill()
+                    break
         for sprite in drawable:
             sprite.draw(screen)
 
