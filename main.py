@@ -40,7 +40,7 @@ def main():
         for shot in shots:
             for asteroid in asteroids:
                 if shot.collide(asteroid):
-                    asteroid.kill()
+                    asteroid.split()
                     shot.kill()
                     break
         for sprite in drawable:
